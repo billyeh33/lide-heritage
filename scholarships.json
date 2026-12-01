@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 04:52",
+ "updated": "2026-12-01 18:27",
  "entries": [
   {
    "id": "sch11501-2548",
@@ -408,6 +408,37 @@
     "grad"
    ],
    "amountMax": 10000
+  },
+  {
+   "id": "sch11501-2550",
+   "cat": "perk",
+   "title": "福清青年獎學金",
+   "grade": "不限",
+   "tags": [
+    "獎學金",
+    "校外"
+   ],
+   "summary": "金額 30000 元。申請方式：(1)本系統線上點選「我要申請」，留下申請紀錄。(2)請於申請截止日前，本系統上傳並填寫申請資料。 申請條件 (一)我國公私立大專校院土木、水利、地質、營建、資源工程等工程相關學系三年級以上或研究所學生。 (二)曾修習隧道工程、地下空間工程、工程地質、土木施工學等隧道相…",
+   "tips": [
+    "收件 2026-12-01 到 2027-01-04",
+    "線上申請",
+    "年級：大三、大四、大四(含)以上、碩班不限、博班不限",
+    "承辦 林哲瑄 分機 34647"
+   ],
+   "source": "清華助學系統 公告 11501-2550",
+   "date": "2026-12-01",
+   "deadline": "2027-01-04",
+   "link": "https://meo110.wwlc.nthu.edu.tw/",
+   "linkLabel": "到清華助學系統申請",
+   "extraLinks": [
+    "https://nthu-scholarship-files.s3.ap-northeast-1.amazonaws.com/oG4IF_UgmABmD_tmR75xSCZLMth6B5Mzn9miaCc-lIs.pdf",
+    "https://nthu-scholarship-files.s3.ap-northeast-1.amazonaws.com/zWgjMIXGRInADVtnnn-0_jZMvodo6KApKBbFeQ2bEno.pdf"
+   ],
+   "flags": [
+    "grad",
+    "open"
+   ],
+   "amountMax": 30000
   },
   {
    "id": "moe1E77F44E3255EFB0",
