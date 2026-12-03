@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 18:15",
+ "updated": "2026-12-03 22:36",
  "entries": [
   {
    "id": "sch11501-2548",
@@ -372,7 +372,7 @@
     "學制：大學院校、大專院校、高中職、國中、國小"
    ],
    "source": "教育部圓夢助學網",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "deadline": "2026-12-31",
    "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=0984A85A3A9A6677",
    "linkLabel": "看完整辦法",
@@ -398,7 +398,7 @@
     "學制：研究所、大專院校、五專前三年、高中職、國中、國小"
    ],
    "source": "教育部圓夢助學網",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "deadline": "2026-12-31",
    "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=6A6B57F5FE966020",
    "linkLabel": "看完整辦法",
@@ -456,7 +456,7 @@
     "學制：研究所、大學院校、大專院校"
    ],
    "source": "教育部圓夢助學網",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "deadline": "2027-01-05",
    "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=1E77F44E3255EFB0",
    "linkLabel": "看完整辦法",
@@ -483,7 +483,7 @@
     "學制：研究所、大專院校"
    ],
    "source": "教育部圓夢助學網",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "deadline": "2027-01-11",
    "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=F513185E9C28D29C",
    "linkLabel": "看完整辦法",
@@ -493,6 +493,35 @@
     "open"
    ],
    "amountMax": 4000
+  },
+  {
+   "id": "sch11502-2552",
+   "cat": "perk",
+   "title": "財團法人臺北市健鼎關懷教育基金會獎學金",
+   "grade": "不限",
+   "tags": [
+    "獎學金",
+    "校外"
+   ],
+   "summary": "金額 10000–50000 元　限 家庭經濟弱勢。緣起：健鼎基金會2006年5月22日成立以來，致力協助家庭經濟弱勢之品學兼優學生就學，提供日常生活關懷及獎學金。自2016年10月起，為擴展本會獎學金獎助 申請資格： 1.符合該會核定之大學特定科系在校學生。 2.家庭經濟弱勢學生，當學期總平均達八十分或班排名前百分之二十，且品行…",
+   "tips": [
+    "收件 2026-12-03 到 2027-01-22",
+    "系統登記後繳紙本",
+    "年級：大學部不限",
+    "承辦 林哲瑄 分機 34647"
+   ],
+   "source": "清華助學系統 公告 11502-2552",
+   "date": "2026-12-03",
+   "deadline": "2027-01-22",
+   "link": "https://meo110.wwlc.nthu.edu.tw/",
+   "linkLabel": "到清華助學系統申請",
+   "extraLinks": [
+    "https://nthu-scholarship-files.s3.ap-northeast-1.amazonaws.com/2l5GGhQJhz8e03xutUkDeYYfL41NRNerQcE1hmqRgLs.pdf"
+   ],
+   "flags": [
+    "poor"
+   ],
+   "amountMax": 50000
   },
   {
    "id": "sch11501-2547",
@@ -554,6 +583,37 @@
     "area"
    ],
    "amountMax": 20000
+  },
+  {
+   "id": "sch11502-2551",
+   "cat": "perk",
+   "title": "平安菁英獎學金",
+   "grade": "不限",
+   "tags": [
+    "獎學金",
+    "校外"
+   ],
+   "summary": "金額 12000–150000 元　限 本國生、35歲以下。申請方式：(1)本系統線上點選「我要申請」(2)於申請截止日前，寄送申請資料至校外設獎單位，始完成申請程序。( 請同學注意申請時限，請勿提早或逾時寄件) 獎助對象及內容 一、平安獎學金：家戶所得90萬(含)以下不分科系(具低收入戶資格者，不在此獎助範圍)。 (一)高中職校100名…",
+   "tips": [
+    "收件 2027-02-17 到 2027-03-10",
+    "系統登記後繳紙本",
+    "年級：碩班不限、博班不限、大學部不限",
+    "承辦 林哲瑄 分機 34647"
+   ],
+   "source": "清華助學系統 公告 11502-2551",
+   "date": "2026-12-03",
+   "deadline": "2027-03-10",
+   "link": "https://meo110.wwlc.nthu.edu.tw/",
+   "linkLabel": "到清華助學系統申請",
+   "extraLinks": [
+    "https://nthu-scholarship-files.s3.ap-northeast-1.amazonaws.com/xZiFBiQHZ2oIOReqB0JZHGm4uyuNPktjnl8UadTvXhw.pdf",
+    "https://nthu-scholarship-files.s3.ap-northeast-1.amazonaws.com/Z0wmVi0f6nvoDDlLcsP81fuOCEoJwdyNmtl6XoSdLPw.pdf"
+   ],
+   "flags": [
+    "poor",
+    "grad"
+   ],
+   "amountMax": 150000
   },
   {
    "id": "sch11501-2549",
