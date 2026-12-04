@@ -1,68 +1,6 @@
 {
- "updated": "2026-12-04 16:53",
+ "updated": "2026-12-05 02:46",
  "entries": [
-  {
-   "id": "sch11501-2548",
-   "cat": "perk",
-   "title": "嘉義市補助高中職及大專院校學生學習活動計畫",
-   "grade": "不限",
-   "tags": [
-    "獎學金",
-    "校外"
-   ],
-   "summary": "金額 最高 18000 元　限 低收入、中低收入、設籍嘉義市。申請流程：(1)本系統線上點選「我要申請」，留下申請紀錄(2)於收件截止日前，寄送申請文件至校外設獎單位指定地址，始完成申請程序。 條件資格： (一)設籍嘉義市一年以上，現就讀國內大專院校且具有學籍之在學學生。 (二)符合社會救助法之中低收、低收入戶標準。 補助方式及內容： 為鼓…",
-   "tips": [
-    "收件 2026-11-24 到 2026-12-04",
-    "系統登記後繳紙本",
-    "年級：大學部不限",
-    "承辦 林哲瑄 分機 34647"
-   ],
-   "source": "清華助學系統 公告 11501-2548",
-   "date": "2026-11-24",
-   "deadline": "2026-12-04",
-   "link": "https://meo110.wwlc.nthu.edu.tw/",
-   "linkLabel": "到清華助學系統申請",
-   "extraLinks": [
-    "https://nthu-scholarship-files.s3.ap-northeast-1.amazonaws.com/64f467e06ba83afc30f9add243630353.pdf",
-    "https://nthu-scholarship-files.s3.ap-northeast-1.amazonaws.com/a674c8efbb8548296d09432cc47f0bb6.pdf"
-   ],
-   "flags": [
-    "poor",
-    "area"
-   ],
-   "amountMax": 18000
-  },
-  {
-   "id": "sch11501-2546",
-   "cat": "perk",
-   "title": "桃園市高級中等以上學校清寒優秀學生獎學金等六項獎學學金",
-   "grade": "不限",
-   "tags": [
-    "獎學金",
-    "校外"
-   ],
-   "summary": "金額 10000–20000 元　限 設籍地於桃園市滿六個月。一、本次受理申請之獎學金如下： (一)桃園市高級中等以上學校清寒優秀學生獎學金。 (二)吳鴻麟先生紀念獎學金。 (三)吳鴻森先生清寒優秀學生獎學金。 (四)劉興荖夫婦優秀學生獎學金。 (五)沈周阿蘭女士優秀學生獎學金。 (六)揚昇清寒優秀學生獎學金。 二、申請資格為設籍本市6個月…",
-   "tips": [
-    "收件 2026-11-18 到 2026-12-04",
-    "線上申請",
-    "年級：大二、大三、大四、碩二(含)以上、博二(含)以上",
-    "承辦 林哲瑄 分機 34647"
-   ],
-   "source": "清華助學系統 公告 11501-2546",
-   "date": "2026-11-18",
-   "deadline": "2026-12-04",
-   "link": "https://meo110.wwlc.nthu.edu.tw/",
-   "linkLabel": "到清華助學系統申請",
-   "extraLinks": [
-    "https://nthu-scholarship-files.s3.ap-northeast-1.amazonaws.com/BG6UpUTF9ryVs2crl8i4xsIazqHjW1DsEf44Tmj1g0M.pdf"
-   ],
-   "flags": [
-    "poor",
-    "area",
-    "grad"
-   ],
-   "amountMax": 20000
-  },
   {
    "id": "sch11501-2531",
    "cat": "perk",
@@ -372,7 +310,7 @@
     "學制：大學院校、大專院校、高中職、國中、國小"
    ],
    "source": "教育部圓夢助學網",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "deadline": "2026-12-31",
    "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=0984A85A3A9A6677",
    "linkLabel": "看完整辦法",
@@ -398,7 +336,7 @@
     "學制：研究所、大專院校、五專前三年、高中職、國中、國小"
    ],
    "source": "教育部圓夢助學網",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "deadline": "2026-12-31",
    "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=6A6B57F5FE966020",
    "linkLabel": "看完整辦法",
@@ -456,7 +394,7 @@
     "學制：研究所、大學院校、大專院校"
    ],
    "source": "教育部圓夢助學網",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "deadline": "2027-01-05",
    "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=1E77F44E3255EFB0",
    "linkLabel": "看完整辦法",
@@ -483,7 +421,7 @@
     "學制：研究所、大專院校"
    ],
    "source": "教育部圓夢助學網",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "deadline": "2027-01-11",
    "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=F513185E9C28D29C",
    "linkLabel": "看完整辦法",
