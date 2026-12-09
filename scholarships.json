@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 01:45",
+ "updated": "2026-12-09 11:19",
  "entries": [
   {
    "id": "sch11501-2542",
@@ -57,6 +57,36 @@
     "grad"
    ],
    "amountMax": 80000
+  },
+  {
+   "id": "sch11501-2554",
+   "cat": "perk",
+   "title": "台糖股份有限公司大學及研究所獎學金",
+   "grade": "不限",
+   "tags": [
+    "獎學金",
+    "校外"
+   ],
+   "summary": "金額 120000 元。請詳閱簡章。",
+   "tips": [
+    "收件 2026-12-09 到 2026-12-21",
+    "線上申請",
+    "年級：大四、碩二",
+    "承辦 林哲瑄 分機 34647"
+   ],
+   "source": "清華助學系統 公告 11501-2554",
+   "date": "2026-12-09",
+   "deadline": "2026-12-21",
+   "link": "https://meo110.wwlc.nthu.edu.tw/",
+   "linkLabel": "到清華助學系統申請",
+   "extraLinks": [
+    "https://nthu-scholarship-files.s3.ap-northeast-1.amazonaws.com/pf2RWNYN_qH6h7PR6e4pwGCj42_NsAU-04cjysgKhSM.pdf"
+   ],
+   "flags": [
+    "grad",
+    "open"
+   ],
+   "amountMax": 120000
   },
   {
    "id": "sch11501-2524",
@@ -522,6 +552,35 @@
     "grad"
    ],
    "amountMax": 150000
+  },
+  {
+   "id": "sch11502-2553",
+   "cat": "perk",
+   "title": "內政部新住民及其子女培力與獎助(勵)學金",
+   "grade": "不限",
+   "tags": [
+    "獎學金",
+    "校外"
+   ],
+   "summary": "金額 7000–15000 元　限 新住民、新住民子女。申請資格：新住民學生、新住民子女 ( 新住民子女：依規定須以子女出生時，其父或母一方為居住臺灣地區設有戶籍之國民，另一方為非居住臺灣地區設有戶籍之國民；若父母雙方均為外國籍者，則視為外國籍學生，不符合新住民子女資格) 申請方式： 1.總統教育獎勵金/特殊才能獎勵金/優秀獎學金/清…",
+   "tips": [
+    "收件 2027-02-11 到 2027-03-11",
+    "線上申請",
+    "承辦 林哲瑄 分機 34647"
+   ],
+   "source": "清華助學系統 公告 11502-2553",
+   "date": "2026-12-09",
+   "deadline": "2027-03-11",
+   "link": "https://meo110.wwlc.nthu.edu.tw/",
+   "linkLabel": "到清華助學系統申請",
+   "extraLinks": [
+    "https://nthu-scholarship-files.s3.ap-northeast-1.amazonaws.com/F0mDFgr84RbM9sPufwpJp-A7P4O-BxnwaHSmCSRx5uo.pdf"
+   ],
+   "flags": [
+    "poor",
+    "grad"
+   ],
+   "amountMax": 15000
   },
   {
    "id": "sch11501-2549",
