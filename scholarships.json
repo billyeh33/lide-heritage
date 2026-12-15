@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 14:07",
+ "updated": "2026-12-15 12:34",
  "entries": [
   {
    "id": "sch11501-2542",
@@ -310,7 +310,7 @@
     "學制：大學院校、大專院校、高中職、國中、國小"
    ],
    "source": "教育部圓夢助學網",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "deadline": "2026-12-31",
    "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=0984A85A3A9A6677",
    "linkLabel": "看完整辦法",
@@ -336,7 +336,7 @@
     "學制：研究所、大專院校、五專前三年、高中職、國中、國小"
    ],
    "source": "教育部圓夢助學網",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "deadline": "2026-12-31",
    "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=6A6B57F5FE966020",
    "linkLabel": "看完整辦法",
@@ -394,7 +394,7 @@
     "學制：研究所、大學院校、大專院校"
    ],
    "source": "教育部圓夢助學網",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "deadline": "2027-01-05",
    "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=1E77F44E3255EFB0",
    "linkLabel": "看完整辦法",
@@ -421,7 +421,7 @@
     "學制：研究所、大專院校"
    ],
    "source": "教育部圓夢助學網",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "deadline": "2027-01-11",
    "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=F513185E9C28D29C",
    "linkLabel": "看完整辦法",
@@ -523,30 +523,60 @@
    "amountMax": 20000
   },
   {
-   "id": "moeC526D22344F1DACE",
+   "id": "sch11502-2556",
    "cat": "perk",
-   "title": "115 年學年度下學期迦叶法堂學習暨社會公益活動獎補助計畫",
+   "title": "中華佛教居士會迦叶法堂學習暨社會公益活動獎補助",
    "grade": "不限",
    "tags": [
     "獎學金",
-    "民間"
+    "校外"
    ],
-   "summary": "金額 20000–35000 元。提供單位：迦叶法堂。",
+   "summary": "金額 15000–20000 元。報名方式：線上填表(網址：https://reurl.cc/xexx31) 獎助方式 (1) 獎學金新臺幣 2 萬元整，社會公益活動補助金上限 1 萬 5 千元整。 (2) 本學期提供 5 個獎助名額（得不足額錄取）。 (3) 申請獎學金及辦理社會公益活動補助金者： 1. 公布獲…",
    "tips": [
-    "申請期間 115/12/21～116/02/20",
-    "請於申請期限內填寫協會之報名表",
-    "學制：大學院校、大專院校"
+    "收件 2026-12-21 到 2027-02-20",
+    "線上申請",
+    "承辦 林哲瑄 分機 34647"
    ],
-   "source": "教育部圓夢助學網",
-   "date": "2026-12-14",
+   "source": "清華助學系統 公告 11502-2556",
+   "date": "2026-12-15",
    "deadline": "2027-02-20",
-   "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=C526D22344F1DACE",
-   "linkLabel": "看完整辦法",
-   "extraLinks": [],
+   "link": "https://meo110.wwlc.nthu.edu.tw/",
+   "linkLabel": "到清華助學系統申請",
+   "extraLinks": [
+    "https://nthu-scholarship-files.s3.ap-northeast-1.amazonaws.com/rblWZUwvZKS-PdlTpOmufiM63DoCy8QU4xBxpvsnx0I.pdf"
+   ],
    "flags": [
+    "grad",
     "open"
    ],
-   "amountMax": 35000
+   "amountMax": 20000
+  },
+  {
+   "id": "sch11501-2555",
+   "cat": "perk",
+   "title": "外交部外交獎學金",
+   "grade": "不限",
+   "tags": [
+    "獎學金",
+    "校外"
+   ],
+   "summary": "金額 25000 元　限 本國生。申請方式：申請截止日前，繳交紙本申請文件至生輔組辦公室 申請資格： 1.具中華民國國籍，且在臺灣地區設有戶籍者。 2.全時進修生，不含在職專班、帶職帶薪進修者。 3.曾於上學年度修習外交、國際公法 、國際私法 、國際關係、國際政治、國際經貿 、國際傳播 、區域研究 、兩岸關係 、…",
+   "tips": [
+    "收件 2026-12-16 到 2027-03-01",
+    "系統登記後繳紙本",
+    "承辦 林哲瑄 分機 34647"
+   ],
+   "source": "清華助學系統 公告 11501-2555",
+   "date": "2026-12-15",
+   "deadline": "2027-03-01",
+   "link": "https://meo110.wwlc.nthu.edu.tw/",
+   "linkLabel": "到清華助學系統申請",
+   "extraLinks": [],
+   "flags": [
+    "grad",
+    "open"
+   ],
+   "amountMax": 25000
   },
   {
    "id": "sch11502-2551",
