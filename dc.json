@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 22:24",
+ "updated": "2026-12-27 20:44",
  "entries": [
   {
    "id": "dc1584559740334374993",
@@ -1756,30 +1756,6 @@
    ],
    "kind": "post",
    "deadline": "2025-12-15"
-  },
-  {
-   "id": "dc1441749106358882436",
-   "cat": "lead",
-   "title": "AI 營隊改為1/30-2/1 三天",
-   "grade": "不限",
-   "tags": [
-    "DC",
-    "活動資訊"
-   ],
-   "summary": "@all 原本的兩梯合併為一梯 請見簡章 更新版:",
-   "tips": [],
-   "source": "立德 DC #在校立德聊天室",
-   "date": "2025-11-22",
-   "link": "https://discord.com/channels/1045122058515910686/1441749106358882436/1441749106358882436",
-   "linkLabel": "到 DC 看原文",
-   "extraLinks": [
-    "https://docs.google.com/document/d/1l_hADw1QibPW1iLgdLBVDKE_WDY8eMJE/edit?usp=sharing&ouid=105181934302724063711&rtpof=true&sd=true"
-   ],
-   "kind": "post",
-   "events": [
-    "2026-01-30",
-    "2026-02-01"
-   ]
   }
  ]
 }
