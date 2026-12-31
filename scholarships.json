@@ -1,206 +1,6 @@
 {
- "updated": "2026-12-31 04:35",
+ "updated": "2027-01-01 03:42",
  "entries": [
-  {
-   "id": "sch11501-2473",
-   "cat": "perk",
-   "title": "晶豪科技教育基金會【大專院校學生公益服務獎助】",
-   "grade": "不限",
-   "tags": [
-    "獎學金",
-    "校外"
-   ],
-   "summary": "金額 1000–200000 元。請於收件截止日前，寄E-mail至設獎單位信箱並寄送正本申請文件至校外設獎單位，始完成申請程序 【獎助對象】 年滿18歲之國內各公私立大專院校之在學學生 (優先評選對象請參考申請辦法) 【服務主題】 自行設計與規畫公益服務內容，主題須符合以下四大類別之一： 愛心志工類❤️ 用陪伴…",
-   "tips": [
-    "收件 2026-09-07 到 2026-12-31",
-    "線上申請",
-    "承辦 林哲瑄 分機 34647"
-   ],
-   "source": "清華助學系統 公告 11501-2473",
-   "date": "2026-09-07",
-   "deadline": "2026-12-31",
-   "link": "https://meo110.wwlc.nthu.edu.tw/",
-   "linkLabel": "到清華助學系統申請",
-   "extraLinks": [
-    "https://nthu-scholarship-files.s3.ap-northeast-1.amazonaws.com/lcVuDIMtl21cs3rKI8rMNPMPHtc1THLJ-GlbI2UNkfM.pdf",
-    "https://nthu-scholarship-files.s3.ap-northeast-1.amazonaws.com/n0e-M8MJSB7swx1OVxXUlG9WGM5ia5yO4BA51rEgLvU.pdf"
-   ],
-   "flags": [
-    "grad",
-    "open"
-   ],
-   "amountMax": 200000
-  },
-  {
-   "id": "sch11501-2318",
-   "cat": "perk",
-   "title": "新生代希望工程",
-   "grade": "不限",
-   "tags": [
-    "獎學金",
-    "校外"
-   ],
-   "summary": "金額 10000 元　限 中低收入、低收入、邊緣戶遭逢變故。限制條件 一、服務對象： 設籍高雄及台南之列冊低收/中低收入戶或邊緣戶遭逢變故等經濟弱勢家庭且目前就讀（或即將就讀）高中以上之青年學子。 二、申請條件： （一）高中學期成績平均70分以上，大學平均75分以上者；或成績未達上述標準，但經師長推薦及慈善會訪視評估，得列為該計畫助學生者…",
-   "tips": [
-    "收件 2026-05-29 到 2026-12-31",
-    "系統登記後繳紙本",
-    "承辦 曾資敏 分機 34662"
-   ],
-   "source": "清華助學系統 公告 11501-2318",
-   "date": "2026-05-29",
-   "deadline": "2026-12-31",
-   "link": "https://meo110.wwlc.nthu.edu.tw/",
-   "linkLabel": "到清華助學系統申請",
-   "extraLinks": [
-    "https://nthu-scholarship-files.s3.ap-northeast-1.amazonaws.com/5c60fb37b5dd3ba60862066856ecd7d8.pdf"
-   ],
-   "flags": [
-    "poor",
-    "grad"
-   ],
-   "amountMax": 10000
-  },
-  {
-   "id": "sch11402-2310",
-   "cat": "perk",
-   "title": "感恩聖仁社會福利慈善基金會-急難救助",
-   "grade": "不限",
-   "tags": [
-    "獎學金",
-    "校外"
-   ],
-   "summary": "金額 5000–15000 元　限 中低收入、低收入、特境家庭、脆弱家庭、且具急難事由致生活陷入困境急需關懷者。申請文件請送至生輔組轉介或校外機關推薦申請。 申請資格 1.具低收入戶、中低收入戶或邊緣戶之貧困家庭、獨居(偶居)老人之貧戶…等對象，經濟頓失依靠，需及時資助之經濟弱勢個案或家庭等。 2.發生急難事由致生活陷困急需關懷者為對象，例：罹患傷(疾)病必須治療或療養，致無法工作者或醫療…",
-   "tips": [
-    "收件 2026-05-20 到 2026-12-31",
-    "系統登記後繳紙本",
-    "承辦 王孝斌 分機 34715"
-   ],
-   "source": "清華助學系統 公告 11402-2310",
-   "date": "2026-05-20",
-   "deadline": "2026-12-31",
-   "link": "https://meo110.wwlc.nthu.edu.tw/",
-   "linkLabel": "到清華助學系統申請",
-   "extraLinks": [
-    "https://nthu-scholarship-files.s3.ap-northeast-1.amazonaws.com/1baf1a39df258709f3ed8c516ce97875.pdf"
-   ],
-   "flags": [
-    "poor",
-    "grad"
-   ],
-   "amountMax": 15000
-  },
-  {
-   "id": "sch11501-2288",
-   "cat": "perk",
-   "title": "財團法人褒忠亭義民中學財團大學院校客家信仰文化研究生獎學金",
-   "grade": "不限",
-   "tags": [
-    "獎學金",
-    "校外"
-   ],
-   "summary": "金額 最高 200000 元　限 論文主題為研究義民爺信仰及客家傳統文化。請協助登入「清華助學系統」，並留下申請紀錄 申請文件紙本寄至「財團法人褒忠亭義民中學財團(303新竹縣新埔鎮義民路三段360號）」 電子檔傳至電子信箱：ym.mm@msa.hinet.net 一、申請資格： （一）台灣各大學校院研究所之研究生。 （二）論文主題為研究義民爺信仰及客…",
-   "tips": [
-    "收件 2026-04-24 到 2026-12-31",
-    "系統登記後繳紙本",
-    "年級：碩班不限",
-    "承辦 曾資敏 分機 34662"
-   ],
-   "source": "清華助學系統 公告 11501-2288",
-   "date": "2026-04-24",
-   "deadline": "2026-12-31",
-   "link": "https://meo110.wwlc.nthu.edu.tw/",
-   "linkLabel": "到清華助學系統申請",
-   "extraLinks": [
-    "https://nthu-scholarship-files.s3.ap-northeast-1.amazonaws.com/3f75b35b1004d3054bf8d8109f13c80c.pdf"
-   ],
-   "flags": [
-    "grad"
-   ],
-   "amountMax": 200000
-  },
-  {
-   "id": "sch11402-2164",
-   "cat": "perk",
-   "title": "中華開發文教基金會技藝職能獎學金",
-   "grade": "不限",
-   "tags": [
-    "獎學金",
-    "校外"
-   ],
-   "summary": "限 低收入、中低收入、本國生、家境清寒。申請方式：請於申請截止日前，寄送紙本申請文件至校外設獎單位，始完成申請程序。 申請條件 (一)本獎學金申請對象為具中華民國國民身分且經教育部認可之各公私立高中職、大學院校(含研究所、碩士班)藝術、體育、技職類(不包含外語類、商業與管理類、電機電子資訊類)清寒優秀在學學生。 (二)…",
-   "tips": [
-    "收件 2026-02-06 到 2026-12-31",
-    "系統登記後繳紙本",
-    "年級：大一、大二、大三、大四、碩班不限",
-    "承辦 曾資敏 分機 34662"
-   ],
-   "source": "清華助學系統 公告 11402-2164",
-   "date": "2026-02-06",
-   "deadline": "2026-12-31",
-   "link": "https://meo110.wwlc.nthu.edu.tw/",
-   "linkLabel": "到清華助學系統申請",
-   "extraLinks": [
-    "https://nthu-scholarship-files.s3.ap-northeast-1.amazonaws.com/be4dbe307b87f5e62a37421fbcb2bf93.pdf"
-   ],
-   "flags": [
-    "poor",
-    "grad"
-   ],
-   "amountMax": 0
-  },
-  {
-   "id": "moe0984A85A3A9A6677",
-   "cat": "perk",
-   "title": "行天宮急難濟助",
-   "grade": "不限",
-   "tags": [
-    "獎學金",
-    "民間"
-   ],
-   "summary": "金額 30000–50000 元。提供單位：財團法人台北行天宮。",
-   "tips": [
-    "申請期間 115/08/17～115/12/31",
-    "向該基金會或其他單位轉介申請",
-    "學制：大學院校、大專院校、高中職、國中、國小"
-   ],
-   "source": "教育部圓夢助學網",
-   "date": "2026-12-31",
-   "deadline": "2026-12-31",
-   "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=0984A85A3A9A6677",
-   "linkLabel": "看完整辦法",
-   "extraLinks": [],
-   "flags": [
-    "poor"
-   ],
-   "amountMax": 50000
-  },
-  {
-   "id": "moe6A6B57F5FE966020",
-   "cat": "perk",
-   "title": "麗寶福容獎助學金",
-   "grade": "不限",
-   "tags": [
-    "獎學金",
-    "民間"
-   ],
-   "summary": "金額 3000–10000 元　限 低收入戶學生、中低收入戶學生、特殊境遇家庭子女、身心障礙學生。提供單位：財團法人麗寶文化藝術基金會。",
-   "tips": [
-    "申請期間 115/09/01～115/12/31",
-    "向就讀學校申請",
-    "學制：研究所、大專院校、五專前三年、高中職、國中、國小"
-   ],
-   "source": "教育部圓夢助學網",
-   "date": "2026-12-31",
-   "deadline": "2026-12-31",
-   "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=6A6B57F5FE966020",
-   "linkLabel": "看完整辦法",
-   "extraLinks": [],
-   "flags": [
-    "poor",
-    "grad"
-   ],
-   "amountMax": 10000
-  },
   {
    "id": "sch11501-2550",
    "cat": "perk",
@@ -248,7 +48,7 @@
     "學制：研究所、大學院校、大專院校"
    ],
    "source": "教育部圓夢助學網",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "deadline": "2027-01-05",
    "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=1E77F44E3255EFB0",
    "linkLabel": "看完整辦法",
@@ -275,7 +75,7 @@
     "學制：研究所、大專院校"
    ],
    "source": "教育部圓夢助學網",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "deadline": "2027-01-11",
    "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=F513185E9C28D29C",
    "linkLabel": "看完整辦法",
@@ -550,6 +350,34 @@
     "open"
    ],
    "amountMax": 2000000
+  },
+  {
+   "id": "moe2C28D363038C300F",
+   "cat": "perk",
+   "title": "新生代希望工程",
+   "grade": "不限",
+   "tags": [
+    "獎學金",
+    "民間"
+   ],
+   "summary": "金額 10000 元　限 低收入戶學生、中低收入戶學生　戶籍 臺南市、高雄市。提供單位：社團法人高雄市社福慈善總會。",
+   "tips": [
+    "申請期間 115/05/21～116/12/31",
+    "至官網下載申請表並檢附相關文件以郵寄方式寄送",
+    "學制：研究所、大專院校、五專前三年、高中職"
+   ],
+   "source": "教育部圓夢助學網",
+   "date": "2027-01-01",
+   "deadline": "2027-12-31",
+   "link": "https://www.edu.tw/helpdreams/Grants_Content.aspx?n=2BBF7170197CE7D3&sms=0A01A72AAB9E5CD4&s=2C28D363038C300F",
+   "linkLabel": "看完整辦法",
+   "extraLinks": [],
+   "flags": [
+    "poor",
+    "area",
+    "grad"
+   ],
+   "amountMax": 10000
   }
  ]
 }
